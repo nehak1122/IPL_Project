@@ -1,0 +1,88 @@
+================================================================================
+IPL INSIGHT EXTRACTOR - COMPREHENSIVE ANALYSIS REPORT
+================================================================================
+
+
+1. DATASET OVERVIEW
+--------------------------------------------------------------------------------
+Total Matches Analyzed: 756
+Total Deliveries Analyzed: 179,078
+Seasons Covered: IPL-2008, IPL-2009, IPL-2010, IPL-2011, IPL-2012, IPL-2013, IPL-2014, IPL-2015, IPL-2016, IPL-2017, IPL-2018, IPL-2019
+Total Teams: 15
+
+
+2. TOP 10 RUN SCORERS
+--------------------------------------------------------------------------------
+ 1. V Kohli                        -  5434 runs
+ 2. SK Raina                       -  5415 runs
+ 3. RG Sharma                      -  4914 runs
+ 4. DA Warner                      -  4741 runs
+ 5. S Dhawan                       -  4632 runs
+ 6. CH Gayle                       -  4560 runs
+ 7. MS Dhoni                       -  4477 runs
+ 8. RV Uthappa                     -  4446 runs
+ 9. AB de Villiers                 -  4428 runs
+10. G Gambhir                      -  4223 runs
+
+
+3. TOP 10 STRIKE RATES (Min 500 runs)
+--------------------------------------------------------------------------------
+ 1. AD Russell                     - SR: 179.95 (1445 runs, 803 balls)
+ 2. SP Narine                      - SR: 166.94 (803 runs, 481 balls)
+ 3. RR Pant                        - SR: 162.32 (1792 runs, 1104 balls)
+ 4. GJ Maxwell                     - SR: 155.54 (1403 runs, 902 balls)
+ 5. CH Morris                      - SR: 153.39 (520 runs, 339 balls)
+ 6. HH Pandya                      - SR: 151.90 (1118 runs, 736 balls)
+ 7. JC Buttler                     - SR: 150.00 (1431 runs, 954 balls)
+ 8. V Sehwag                       - SR: 148.83 (2728 runs, 1833 balls)
+ 9. AB de Villiers                 - SR: 148.74 (4428 runs, 2977 balls)
+10. CH Gayle                       - SR: 145.64 (4560 runs, 3131 balls)
+
+
+4. TEAM WIN PERCENTAGES
+--------------------------------------------------------------------------------
+Rising Pune Supergiant              - 62.50% (10/16 matches)
+Delhi Capitals                      - 62.50% (10/16 matches)
+Chennai Super Kings                 - 60.98% (100/164 matches)
+Mumbai Indians                      - 58.29% (109/187 matches)
+Sunrisers Hyderabad                 - 53.70% (58/108 matches)
+Kolkata Knight Riders               - 51.69% (92/178 matches)
+Rajasthan Royals                    - 51.02% (75/147 matches)
+Royal Challengers Bangalore         - 46.67% (84/180 matches)
+Kings XI Punjab                     - 46.59% (82/176 matches)
+Gujarat Lions                       - 43.33% (13/30 matches)
+Kochi Tuskers Kerala                - 42.86% (6/14 matches)
+Delhi Daredevils                    - 41.61% (67/161 matches)
+Deccan Chargers                     - 38.67% (29/75 matches)
+Rising Pune Supergiants             - 35.71% (5/14 matches)
+Pune Warriors                       - 26.09% (12/46 matches)
+
+
+5. KEY SEASONAL INSIGHTS
+--------------------------------------------------------------------------------
+Highest Scoring Season: IPL-2013 (22,602 runs)
+Most Matches in Season: IPL-2013 (76 matches)
+Toss Winner becomes Match Winner: 51.98% of the time
+
+
+6. TOP 5 PLAYER OF THE MATCH AWARDS
+--------------------------------------------------------------------------------
+1. CH Gayle                       - 21 awards
+2. AB de Villiers                 - 20 awards
+3. RG Sharma                      - 17 awards
+4. MS Dhoni                       - 17 awards
+5. DA Warner                      - 17 awards
+
+
+7. GENERATED VISUALIZATIONS
+--------------------------------------------------------------------------------
+✓ top_batsmen_runs.png - Top 15 run scorers bar chart
+✓ best_strike_rates.png - Top 15 strike rates bar chart
+✓ team_win_percentage.png - Team win percentages
+✓ season_trends.png - Season-wise run trends
+✓ player_comparison.png - Multi-metric player comparison
+
+
+================================================================================
+END OF REPORT
+================================================================================
